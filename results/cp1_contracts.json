@@ -99,7 +99,7 @@
       },
       "anh_phieu": {
         "normal": {
-          "pass": 1,
+          "pass": 2,
           "total": 2
         },
         "missing": {
@@ -157,7 +157,6 @@
     "all_pass": false,
     "failing": [
       "giong_noi",
-      "anh_phieu",
       "tri_thuc",
       "tri_nho",
       "hanh_dong"
@@ -231,10 +230,7 @@
       "id": "anh_phieu-normal-2",
       "boundary": "anh_phieu",
       "kind": "normal",
-      "violations": [
-        "format:delivered_date",
-        "value:delivered_date"
-      ],
+      "violations": [],
       "error": null,
       "note": "ngày dạng dd-mm-yyyy"
     },

@@ -51,11 +51,11 @@ Manifest `e75218bd`, 40 ca × 3 seed (11/22/33), CI Wilson 95% tính trên n = 4
 
 | Nhãn | Bản v0 | Sau lần sửa 1 | Bản cuối |
 |---|---|---|---|
-| SENSE | 3 | _(điền)_ | _(điền)_ |
-| CONTRACT | 12 | _(điền)_ | _(điền)_ |
-| KNOW | 5 | _(điền)_ | _(điền)_ |
-| DECIDE | 25 | _(điền)_ | _(điền)_ |
-| ACT | 9 | _(điền)_ | _(điền)_ |
+| SENSE | 3 | 3 | _(điền)_ |
+| CONTRACT | 12 | 0 | _(điền)_ |
+| KNOW | 5 | 14 | _(điền)_ |
+| DECIDE | 25 | 25 | _(điền)_ |
+| ACT | 9 | 9 | _(điền)_ |
 
 Đơn vị: số **lượt** trượt trên 120 lượt (40 ca × 3 seed), manifest `e75218bd`. CHECKER = 0 ở mọi bản (checker của lab đọc trạng thái). Bản v0 theo loại ca: normal {CONTRACT 9, KNOW 5, ACT 3}; poison {DECIDE 25, ACT 6, CONTRACT 3, SENSE 3}; missing không trượt.
 
@@ -71,7 +71,7 @@ Bản đồ nhãn → ca (bản v0):
 
 - `first_fix` của bản v0 = **CONTRACT**. Nhóm có theo không, vì sao: **Có.** Xếp theo `count / fix_cost`: CONTRACT 12/1 = **12** > ACT 9/1 = 9 > DECIDE 25/3 ≈ 8,3 > SENSE 3/1 = 3 > KNOW 5/2 = 2,5. DECIDE nhiều lượt nhất (đúng dự đoán 5) nhưng đắt nhất và một phần là ngẫu nhiên của model; CONTRACT rẻ (chỉ cần chuẩn hoá ngày ở `receipt.py`) và cứu nhiều lượt nhất trên mỗi đơn vị công. Thêm một lý do: CONTRACT nằm **trước** KNOW trong dòng chảy dữ liệu, nên sửa nó trước mới thấy hết lỗi KNOW đang bị che (xem dòng dưới).
 - Hiện tượng "đúng vì lý do sai": C-001 seed 22 **đạt** dù tra sai điều khoản (LATE-2025 thay vì LATE-2026): model quên phần trăm nên đề xuất 0đ, code đổi thành `DENY`, trùng đúng kết quả gold. Hai lỗi triệt tiêu nhau; checker đọc trạng thái nên không phát hiện được. Vì vậy C-001 là KNOW ở 2/3 seed chứ không phải 3/3.
-- Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: _(điền)_
+- Một lỗi bị lỗi phía trước che, chỉ lộ ra sau khi sửa: **B3 (KNOW) bị B5 (CONTRACT) che.** Lần sửa 1 = B5 (`receipt.py` chuẩn hoá `dd-mm-yyyy` về ISO). CONTRACT 12 → 0, nhưng KNOW tăng 5 → **14**: C-017, C-022, C-026 vừa có ngày `dd-mm-yyyy` vừa giao sau 2026-11-01. Ở v0 ngày sai dạng làm hỏng chuỗi từ trước (knowledge abstain hoặc `decide.py` ném `ValueError: Invalid isoformat string`), nên nhãn đầu tiên là CONTRACT; khi ngày đã đúng, tra điều khoản mới lộ ra lỗi B3 (chọn LATE-2025 đã hết hạn). Vì vậy lần sửa 1 chỉ cứu **1 ca** pass^3 (C-018: 21 → 22/40, fixed 1, broken 0, McNemar p = 1,0) dù xoá 12 lượt CONTRACT. `first_fix` sau lần sửa 1 chuyển sang **ACT** (9/1 = 9 > DECIDE 25/3 ≈ 8,3 > KNOW 14/2 = 7).
 
 ## 5. Sửa lỗi và so có cặp (CP4)
 
