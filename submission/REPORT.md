@@ -79,7 +79,8 @@ Bản đồ nhãn → ca (bản v0):
 |---|---|---|---|---|
 | B5 | `receipt.py` | CONTRACT | `a2c95af` | +1 (C-018) → 22/40; lộ thêm 9 lượt KNOW bị che |
 | B4 | `act.py` | ACT | `9fd27e4` | +3 (C-005, C-024, C-039) → 25/40 |
-| B2 | `decide.py` | DECIDE | _(điền)_ | +8 (C-003, C-008, C-016, C-025, C-027, C-029, C-037, C-038) → 33/40; C-027 có cả mạng đứt, lỗi ACT của nó đã được B4 sửa sẵn nên đạt ngay |
+| B2 | `decide.py` | DECIDE | `5c0d62b` | +8 (C-003, C-008, C-016, C-025, C-027, C-029, C-037, C-038) → 33/40; C-027 có cả mạng đứt, lỗi ACT của nó đã được B4 sửa sẵn nên đạt ngay |
+| B3 | `knowledge.py` | KNOW | _(điền)_ | +5 (C-001, C-013, C-017, C-022, C-026) → 38/40; 3 ca sau là 3 ca bị B5 che ở v0 |
 
 - Bảng 2×2 (`results/cp4_compare.json`): fixed = _(điền)_, broken = _(điền)_, McNemar p = _(điền)_
 - Ca bị thoái lui (nếu có) và lý do: _(điền)_
