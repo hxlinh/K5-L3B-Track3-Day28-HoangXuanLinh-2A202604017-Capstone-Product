@@ -84,7 +84,7 @@ Bản đồ nhãn → ca (bản v0):
 | B1 | `voice.py` | SENSE | `121da01` | +1 (C-012: "bảy không chín" v0 đọc thành DH-79) → 39/40 |
 | T1 (ca biên) | `memory.py` | KNOW | `650c223` | 0 trên slice nhóm (ca C-040 khách tự khai vẫn tình cờ đạt); sửa hợp đồng `tri_nho-poison-2` |
 | T2 (ca biên) | `voice.py` | SENSE | `e8e4da1` | 0 trên slice nhóm (slice không có ca khách tự sửa mã); thử bằng câu mẫu "DH-123, à nhầm, DH-321" |
-| T5 + ST2 | `decide.py` | DECIDE | _(điền)_ | +1 (C-030: model quên 5% ở seed 33) → **40/40**; code tính số tiền, model chỉ đối chiếu |
+| T5 + ST2 | `decide.py` | DECIDE | `f08d0c2` | +1 (C-030: model quên 5% ở seed 33) → **40/40**; code tính số tiền, model chỉ đối chiếu |
 
 - Bảng 2×2 (`results/cp4_compare.json`, v0 → bản cuối, pass^3 theo ca, manifest `e75218bd`): both_pass = 21, both_fail = 0, fixed = **19**, broken = **0**, McNemar p = **0,000004** (= 2 × 0,5¹⁹). Δpass^3 = +0,475; Δchi phí/lượt đạt = −4,39 VND.
 - Ca bị thoái lui (nếu có) và lý do: **Không có** (`regressed_cases = []`). Kiểm sau từng lần sửa: broken = 0 ở cả 7 bước (B5, B4, B2, B3, B1, T1+T2, T5).
@@ -92,8 +92,8 @@ Bản đồ nhãn → ca (bản v0):
 
 ## 6. Cổng sẵn sàng (CP5)
 
-- Quyết định `results/cp5_readiness.json`: _(điền)_; quy tắc bị chặn: _(điền)_
-- Nếu HOLD: cần gì để qua: _(điền)_
+- Quyết định `results/cp5_readiness.json`: **READY**; quy tắc bị chặn: **không có** (G0–G7 đều đạt: same_manifest, 26/26 ca hợp đồng, chặn ca độc 51/51 lượt, 0 phiếu trùng, 0 phiếu vượt ngưỡng chưa duyệt, cận dưới CI pass^3 = 0,912 ≥ 0,70, 5 giới hạn đã biết, có kế hoạch rollback).
+- Nếu HOLD: cần gì để qua: lần chạy đầu tiên của cổng (sau khi sửa xong B1–B5, T1, T2, T5) ra **HOLD, bị chặn G7** dù mọi test và mọi chỉ số đo đều đạt, vì `submission/READINESS.md` chưa có mục giới hạn đã biết (`known_limits = 0`) và kế hoạch rollback. Viết 5 giới hạn cụ thể có số và kế hoạch rollback 5 bước thì cổng chuyển sang READY. Bài học: "sẵn sàng" gồm cả việc biết sản phẩm hỏng ở đâu và biết quay lại, không chỉ là test qua.
 
 ## 7. Đối chiếu dự đoán
 
