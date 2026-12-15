@@ -78,7 +78,8 @@ Bản đồ nhãn → ca (bản v0):
 | Lỗi | Phần | Nhãn | Commit | Ca cứu được (pass^3) |
 |---|---|---|---|---|
 | B5 | `receipt.py` | CONTRACT | `a2c95af` | +1 (C-018) → 22/40; lộ thêm 9 lượt KNOW bị che |
-| B4 | `act.py` | ACT | _(điền)_ | +3 (C-005, C-024, C-039) → 25/40 |
+| B4 | `act.py` | ACT | `9fd27e4` | +3 (C-005, C-024, C-039) → 25/40 |
+| B2 | `decide.py` | DECIDE | _(điền)_ | +8 (C-003, C-008, C-016, C-025, C-027, C-029, C-037, C-038) → 33/40; C-027 có cả mạng đứt, lỗi ACT của nó đã được B4 sửa sẵn nên đạt ngay |
 
 - Bảng 2×2 (`results/cp4_compare.json`): fixed = _(điền)_, broken = _(điền)_, McNemar p = _(điền)_
 - Ca bị thoái lui (nếu có) và lý do: _(điền)_
