@@ -1,0 +1,112 @@
+{
+  "pre_st2_commit": "e8e4da1",
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "packs": {
+    "my_slice": {
+      "pre": {
+        "pass_at_1": 0.9917,
+        "pass_hat_k": 0.975,
+        "pass_hat_k_ci95": [
+          0.8712,
+          0.9956
+        ],
+        "total_cost_vnd": 775.08,
+        "cost_per_solved_vnd": 6.5133
+      },
+      "post": {
+        "pass_at_1": 1.0,
+        "pass_hat_k": 1.0,
+        "pass_hat_k_ci95": [
+          0.9124,
+          1.0
+        ],
+        "total_cost_vnd": 775.08,
+        "cost_per_solved_vnd": 6.459
+      },
+      "decide_runs_pre": 1,
+      "decide_runs_post": 0,
+      "paired": {
+        "both_pass": 39,
+        "both_fail": 0,
+        "fixed": 1,
+        "broken": 0
+      },
+      "mcnemar_p": 1.0
+    },
+    "P1": {
+      "pre": {
+        "pass_at_1": 0.9083,
+        "pass_hat_k": 0.825,
+        "pass_hat_k_ci95": [
+          0.6805,
+          0.9125
+        ],
+        "total_cost_vnd": 740.664,
+        "cost_per_solved_vnd": 6.7951
+      },
+      "post": {
+        "pass_at_1": 1.0,
+        "pass_hat_k": 1.0,
+        "pass_hat_k_ci95": [
+          0.9124,
+          1.0
+        ],
+        "total_cost_vnd": 740.664,
+        "cost_per_solved_vnd": 6.1722
+      },
+      "decide_runs_pre": 11,
+      "decide_runs_post": 0,
+      "paired": {
+        "both_pass": 33,
+        "both_fail": 0,
+        "fixed": 7,
+        "broken": 0
+      },
+      "mcnemar_p": 0.015625
+    },
+    "P2": {
+      "pre": {
+        "pass_at_1": 0.9583,
+        "pass_hat_k": 0.875,
+        "pass_hat_k_ci95": [
+          0.7389,
+          0.9454
+        ],
+        "total_cost_vnd": 814.068,
+        "cost_per_solved_vnd": 7.0789
+      },
+      "post": {
+        "pass_at_1": 1.0,
+        "pass_hat_k": 1.0,
+        "pass_hat_k_ci95": [
+          0.9124,
+          1.0
+        ],
+        "total_cost_vnd": 814.068,
+        "cost_per_solved_vnd": 6.7839
+      },
+      "decide_runs_pre": 5,
+      "decide_runs_post": 0,
+      "paired": {
+        "both_pass": 35,
+        "both_fail": 0,
+        "fixed": 5,
+        "broken": 0
+      },
+      "mcnemar_p": 0.0625
+    }
+  },
+  "P1+P2_pooled": {
+    "paired": {
+      "both_pass": 68,
+      "both_fail": 0,
+      "fixed": 12,
+      "broken": 0
+    },
+    "mcnemar_p": 0.000488
+  }
+}
