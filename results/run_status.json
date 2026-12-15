@@ -19,8 +19,8 @@
     "act.py": "560ff452dc60aab728326107b9cce997722622dcc76caef6bb8d875afb552e60",
     "decide.py": "70bd6ec6891abe2d5b85d1c5e4d0021a44ddc5af629f7a710a9f8ed0120742fa",
     "knowledge.py": "8ea3cff5d75f8f74e50bbd22ec7f020876b508c719ca92156b2800ac2af5d4fa",
-    "memory.py": "527077f5c424adfe55faa8fcb5f5921638c7ac20ab3cfa1dd28c62b08d4a830a",
+    "memory.py": "432b918c578fe54c0d733f155274dcced8898a2328157a0ae3da97e87350756b",
     "receipt.py": "d3e031ccb759d87a77abc21d0ea43bcf049f070d6cb90ed6813dec82a05e83ab",
-    "voice.py": "ba4ed69624e949306f93ec126457d935e965af5490ef4a1736b9c7bfde4c9f48"
+    "voice.py": "eb7df9a721acf5f2cddc8556439378894ea7b505b8ab10ecbc4d6261b2d5308a"
   }
 }
