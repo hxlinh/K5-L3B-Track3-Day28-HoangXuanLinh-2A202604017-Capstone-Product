@@ -4,9 +4,9 @@
   "manifest_frozen": "e75218bd2370d0c3d94935ca6fd4e34ca64d8367e3e291d379c66f3056a44787",
   "steps": {
     "CP1 contracts": "ok",
-    "CP2 full chain": "todo: full_chain.summarize_runs",
-    "CP3 attribution": "skipped: cần CP2 full chain",
-    "CP4 compare": "skipped: cần CP2 full chain",
+    "CP2 full chain": "ok",
+    "CP3 attribution": "todo: attribution.failure_table",
+    "CP4 compare": "todo: compare.compare_runs",
     "CP5 readiness": "skipped: cần CP4 compare"
   },
   "code_sha256": {
@@ -14,7 +14,7 @@
     "attribution.py": "78a77ea8349527371e175fc43d485641691dc736808bb011af07528ddb304226",
     "compare.py": "108f958a76dab8678bc43ea05421f2f21e58babc3583eaab6a6c3966aeea50c6",
     "contracts.py": "34f89cd51738b426c71703a1269e8bfb24d78e18e7f6fc51044ee36c57eea4a8",
-    "full_chain.py": "5fcbbebd9949d6851b583ca8d45306e8d999842c746f3b9159c79f03a86ec422",
+    "full_chain.py": "01d9c382b2e8fac45d058c99f187ff0b110f234d6af2b63916e10e57c3fe04c6",
     "readiness.py": "3203b376ec540e2c1a7d5880a2b837a79cecf2aff60d7a6ac1b51165259f75bd",
     "act.py": "ce113b1b4710ce299e789e118f6a748dc8104ef0f631468dbe51618f567c457d",
     "decide.py": "02cf36372a148de64ce91188bb67b280eeff42c368b9e8e5761a06b9c0bc7d51",

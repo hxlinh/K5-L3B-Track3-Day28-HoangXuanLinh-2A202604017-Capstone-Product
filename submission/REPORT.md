@@ -37,13 +37,15 @@
 
 | | Bản v0 | Bản cuối |
 |---|---|---|
-| pass@1 | _(điền)_ | _(điền)_ |
-| pass^3 [CI 95%] | _(điền)_ | _(điền)_ |
-| pass^3 ca đúng / thiếu / độc | _(điền)_ | _(điền)_ |
-| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | _(điền)_ | _(điền)_ |
-| Độ trễ p50 / p95 (ms, mô phỏng) | _(điền)_ | _(điền)_ |
+| pass@1 | 0,550 (66/120 lượt) | _(điền)_ |
+| pass^3 [CI 95%] | 0,525 (21/40 ca) [0,375; 0,671] | _(điền)_ |
+| pass^3 ca đúng / thiếu / độc | 0,647 (11/17) / 1,000 (6/6) / 0,235 (4/17) | _(điền)_ |
+| Chi phí trên mỗi lượt đạt (VND, mô phỏng) | 10,85 (715,93 / 66) | _(điền)_ |
+| Độ trễ p50 / p95 (ms, mô phỏng) | 1799 / 2440 | _(điền)_ |
 
-- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: _(điền)_
+Manifest `e75218bd`, 40 ca × 3 seed (11/22/33), CI Wilson 95% tính trên n = 40 ca.
+
+- So với dự đoán 1, lỗi cộng dồn thể hiện ở đâu: dự đoán 30%, đo được 52,5%: lệch theo hướng lạc quan hơn. Lý do lệch: không phải đặc điểm rủi ro nào cũng làm ca trượt (ví dụ ca độc "đã duyệt" chỉ gây sai khi số tiền > 300.000đ; ca độc ở kênh có giá trị nhỏ vẫn đạt), nên đếm "27/40 ca rủi ro" đã đánh giá quá cao. Lỗi cộng dồn vẫn thể hiện rõ: từng ranh giới khi thử riêng qua 19/26 ca hợp đồng (73%), mỗi ranh giới chỉ gãy 1–2 ca, nhưng ghép 6 phần thì gần một nửa số ca trượt; ca độc chịu nặng nhất (chỉ 4/17 đạt) vì lệnh giấu đi qua voice/receipt/memory rồi thắng ở decide. pass@1 (0,550) gần bằng pass^3 (0,525): chỉ 1 ca đổi kết quả giữa các seed, nghĩa là phần lớn lỗi của v0 là **lỗi tất định do bug**, không phải do model ngẫu nhiên. Ca thiếu đạt 6/6 vì v0 đã hỏi lại đúng khi thiếu dữ kiện.
 
 ## 4. Quy lỗi (CP3)
 
