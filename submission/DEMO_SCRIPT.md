@@ -59,4 +59,6 @@ python -c "import json; d = json.load(open('results/cp5_readiness.json', encodin
 ## Video dự phòng
 
 <!-- Link video quay nhịp 2 và nhịp 3 (Drive/YouTube không công khai...). -->
-_(điền)_
+https://drive.google.com/file/d/18g-wFYrhNzEdhixhxV4DKjwOj9nj-aAr/view?usp=sharing
+
+Nhịp 2 (C-013, seed 11) và nhịp 3 (C-025, v0 rồi bản cuối), 2:17. Các lệnh ở mục "Lệnh chạy live" được chạy thật lúc quay; thuyết minh bằng giọng máy (xem mục 4 của báo cáo cá nhân).

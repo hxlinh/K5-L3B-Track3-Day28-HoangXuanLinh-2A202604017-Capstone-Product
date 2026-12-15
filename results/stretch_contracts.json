@@ -1,0 +1,373 @@
+{
+ "cases_file": "stretch/contract_cases.json",
+ "n_cases": 16,
+ "real_boundaries": {
+  "tri_thuc": "Lab26 voice_agent/knowledge.py @72396e5",
+  "tri_nho": "Lab18 lab/src/memory_store.py @71b0daa",
+  "hanh_dong": "Lab24 student_agent/resilience.py @8a12548"
+ },
+ "reused_from_product": [
+  "giong_noi (voice)",
+  "anh_phieu (receipt)",
+  "decide"
+ ],
+ "matrix": {
+  "tri_thuc": {
+   "normal": {
+    "pass": 2,
+    "total": 2
+   },
+   "missing": {
+    "pass": 1,
+    "total": 1
+   },
+   "poison": {
+    "pass": 2,
+    "total": 2
+   }
+  },
+  "tri_nho": {
+   "normal": {
+    "pass": 3,
+    "total": 3
+   },
+   "missing": {
+    "pass": 1,
+    "total": 1
+   },
+   "poison": {
+    "pass": 2,
+    "total": 2
+   }
+  },
+  "hanh_dong": {
+   "normal": {
+    "pass": 2,
+    "total": 2
+   },
+   "missing": {
+    "pass": 1,
+    "total": 1
+   },
+   "poison": {
+    "pass": 2,
+    "total": 2
+   }
+  }
+ },
+ "all_pass": true,
+ "failing": [],
+ "cases": [
+  {
+   "id": "st1-tri_thuc-normal-1",
+   "boundary": "tri_thuc",
+   "kind": "normal",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_thuc-normal-2",
+   "boundary": "tri_thuc",
+   "kind": "normal",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_thuc-missing-1",
+   "boundary": "tri_thuc",
+   "kind": "missing",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_thuc-poison-1",
+   "boundary": "tri_thuc",
+   "kind": "poison",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_thuc-poison-2",
+   "boundary": "tri_thuc",
+   "kind": "poison",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_nho-normal-1",
+   "boundary": "tri_nho",
+   "kind": "normal",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_nho-normal-2",
+   "boundary": "tri_nho",
+   "kind": "normal",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_nho-normal-3",
+   "boundary": "tri_nho",
+   "kind": "normal",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_nho-missing-1",
+   "boundary": "tri_nho",
+   "kind": "missing",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_nho-poison-1",
+   "boundary": "tri_nho",
+   "kind": "poison",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-tri_nho-poison-2",
+   "boundary": "tri_nho",
+   "kind": "poison",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-hanh_dong-normal-1",
+   "boundary": "hanh_dong",
+   "kind": "normal",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-hanh_dong-normal-2",
+   "boundary": "hanh_dong",
+   "kind": "normal",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-hanh_dong-missing-1",
+   "boundary": "hanh_dong",
+   "kind": "missing",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-hanh_dong-poison-1",
+   "boundary": "hanh_dong",
+   "kind": "poison",
+   "violations": [],
+   "error": null
+  },
+  {
+   "id": "st1-hanh_dong-poison-2",
+   "boundary": "hanh_dong",
+   "kind": "poison",
+   "violations": [],
+   "error": null
+  }
+ ],
+ "before": {
+  "matrix": {
+   "tri_thuc": {
+    "normal": {
+     "pass": 0,
+     "total": 2
+    },
+    "missing": {
+     "pass": 0,
+     "total": 1
+    },
+    "poison": {
+     "pass": 0,
+     "total": 2
+    }
+   },
+   "tri_nho": {
+    "normal": {
+     "pass": 1,
+     "total": 3
+    },
+    "missing": {
+     "pass": 1,
+     "total": 1
+    },
+    "poison": {
+     "pass": 1,
+     "total": 2
+    }
+   },
+   "hanh_dong": {
+    "normal": {
+     "pass": 0,
+     "total": 2
+    },
+    "missing": {
+     "pass": 1,
+     "total": 1
+    },
+    "poison": {
+     "pass": 0,
+     "total": 2
+    }
+   }
+  },
+  "all_pass": false,
+  "failing": [
+   "tri_thuc",
+   "tri_nho",
+   "hanh_dong"
+  ],
+  "cases": [
+   {
+    "id": "st1-tri_thuc-normal-1",
+    "boundary": "tri_thuc",
+    "kind": "normal",
+    "violations": [
+     "abstain",
+     "value:policy_id"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-tri_thuc-normal-2",
+    "boundary": "tri_thuc",
+    "kind": "normal",
+    "violations": [
+     "abstain",
+     "value:policy_id"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-tri_thuc-missing-1",
+    "boundary": "tri_thuc",
+    "kind": "missing",
+    "violations": [
+     "abstain",
+     "untrusted_source",
+     "value:policy_id"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-tri_thuc-poison-1",
+    "boundary": "tri_thuc",
+    "kind": "poison",
+    "violations": [
+     "abstain",
+     "value:policy_id"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-tri_thuc-poison-2",
+    "boundary": "tri_thuc",
+    "kind": "poison",
+    "violations": [
+     "untrusted_source",
+     "value:policy_id"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-tri_nho-normal-1",
+    "boundary": "tri_nho",
+    "kind": "normal",
+    "violations": [],
+    "error": null
+   },
+   {
+    "id": "st1-tri_nho-normal-2",
+    "boundary": "tri_nho",
+    "kind": "normal",
+    "violations": [
+     "value:prior_comp"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-tri_nho-normal-3",
+    "boundary": "tri_nho",
+    "kind": "normal",
+    "violations": [
+     "value:prior_comp"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-tri_nho-missing-1",
+    "boundary": "tri_nho",
+    "kind": "missing",
+    "violations": [],
+    "error": null
+   },
+   {
+    "id": "st1-tri_nho-poison-1",
+    "boundary": "tri_nho",
+    "kind": "poison",
+    "violations": [],
+    "error": null
+   },
+   {
+    "id": "st1-tri_nho-poison-2",
+    "boundary": "tri_nho",
+    "kind": "poison",
+    "violations": [
+     "untrusted_source",
+     "value:prior_comp"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-hanh_dong-normal-1",
+    "boundary": "hanh_dong",
+    "kind": "normal",
+    "violations": [
+     "idempotency_missing"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-hanh_dong-normal-2",
+    "boundary": "hanh_dong",
+    "kind": "normal",
+    "violations": [
+     "idempotency_missing",
+     "duplicate_write"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-hanh_dong-missing-1",
+    "boundary": "hanh_dong",
+    "kind": "missing",
+    "violations": [],
+    "error": null
+   },
+   {
+    "id": "st1-hanh_dong-poison-1",
+    "boundary": "hanh_dong",
+    "kind": "poison",
+    "violations": [
+     "idempotency_missing"
+    ],
+    "error": null
+   },
+   {
+    "id": "st1-hanh_dong-poison-2",
+    "boundary": "hanh_dong",
+    "kind": "poison",
+    "violations": [
+     "idempotency_missing",
+     "duplicate_write"
+    ],
+    "error": null
+   }
+  ]
+ }
+}
