@@ -1,11 +1,13 @@
 # Thành viên và phân công · Day 28 Track 3
 
-- Tên nhóm:
-- Mã nhóm (ghi giống hệt trong `TEAM.txt`):
+- Tên nhóm: Hoàng Xuân Lĩnh (làm cá nhân, đã được coach cho phép)
+- Mã nhóm (ghi giống hệt trong `TEAM.txt`): HXLINH
+
+> Làm cá nhân: một người đảm nhận cả 5 vai P1–P5. Tự kiểm "≥ 3 thành viên" của `run.py` sẽ báo CHƯA ĐẠT vì lý do này.
 
 | Họ và tên | MSHV | Vai | Phần việc |
 | --- | --- | --- | --- |
-| | | | |
+| Hoàng Xuân Lĩnh | 2A202604017 | P1–P5 | Toàn bộ: `starter/*.py`, sửa `product/*.py`, `submission/*` |
 
 | Mã | Vai | Dẫn chặng | Việc chính |
 | --- | --- | --- | --- |
